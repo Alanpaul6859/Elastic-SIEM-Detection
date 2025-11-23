@@ -1,0 +1,6 @@
+{ "index": { "_index": "logs-web-auth", "_id": "1" } }
+{ "event": { "category": "authentication", "action": "login", "outcome": "failure" }, "source": { "ip": "203.0.113.10" }, "user": { "name": "alice" } }
+{ "index": { "_index": "logs-web-auth", "_id": "2" } }
+{ "event": { "category": "authentication", "action": "login", "outcome": "failure" }, "source": { "ip": "203.0.113.10" }, "user": { "name": "bob" } }
+{ "index": { "_index": "logs-web-auth", "_id": "3" } }
+{ "event": { "category": "authentication", "action": "login", "outcome": "success" }, "source": { "ip": "203.0.113.10" }, "user": { "name": "alice" } }

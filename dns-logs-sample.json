@@ -1,0 +1,4 @@
+{ "index": { "_index": "logs-dns", "_id": "1" } }
+{ "event": { "dataset": "dns" }, "host": { "name": "client01" }, "dns": { "question": { "name": "ajd92ks.client.lab-tunnel.example.com", "registered_domain": "lab-tunnel.example.com" } } }
+{ "index": { "_index": "logs-dns", "_id": "2" } }
+{ "event": { "dataset": "dns" }, "host": { "name": "client01" }, "dns": { "question": { "name": "zm3012x.client.lab-tunnel.example.com", "registered_domain": "lab-tunnel.example.com" } } }
